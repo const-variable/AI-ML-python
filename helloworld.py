@@ -14,3 +14,5 @@ print(user_details.keys());
 user_details_values = user_details.values();
 
 print(f"User Details: {user_details}, Values: {user_details_values}");
+
+list_even_numbers = [i for i in range(10) if i % 2 == 0];
