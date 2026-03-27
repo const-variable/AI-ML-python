@@ -1,8 +1,7 @@
 from openai import OpenAI
-# import os
+import os
 client = OpenAI(
-    # api_key=os.environ.get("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"),
-    api_key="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",
+    api_key=os.environ.get("GROQ_API_KEY"),
     base_url="https://api.groq.com/openai/v1",
 )
 
