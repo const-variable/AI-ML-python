@@ -1,4 +1,3 @@
-
 user_preference = input("Enter your preference (veg/nonveg) and availability (yes/no) separated by a space: ");
 
 menu = {
